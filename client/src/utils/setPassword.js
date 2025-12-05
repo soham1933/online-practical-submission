@@ -1,7 +1,7 @@
 // server/utils/setPassword.js
 require("dotenv").config();
 const mongoose = require("mongoose");
-const User = require("../models/User");
+const User = require("../../../server/models/User");
 const bcrypt = require("bcryptjs");
 
 const MONGO = process.env.MONGO_URI || "mongodb://localhost:27017/practicaldb";

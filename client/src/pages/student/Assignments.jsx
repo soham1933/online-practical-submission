@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { connectSocket } from "../../../../server/utils/socket";
+import { connectSocket } from "../../utils/socket";
 
 export default function Assignments(){
   const [assignments, setAssignments] = useState([]);
